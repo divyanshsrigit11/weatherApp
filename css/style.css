@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+
+  background: linear-gradient(rgba(0, 0, 50, 0.6), rgba(0, 0, 0, 0.6)), url("../img/bg.jpg") no-repeat center center fixed;
+  background-size: cover; 
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-y: hidden;
+}
+
+.container {
+  width: 350px;
+  min-height: 450px;
+  margin: 70px auto;
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(34, 0, 255, 0.892), rgba(35, 234, 231, 0.8));
+
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+
+  color: #fff;
+  text-align: center;
+}
+
+.container .search {
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.container .search input {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  outline: none;
+  border-radius: 25px 25px 25px 25px;
+  font-size: 14px;
+}
+
+.container .search button {
+  margin-left: 15px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+  color: #333;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease;
+}
+
+.container .search button:hover {
+  transform: scale(1.05);
+}
+
+.weather-icon {
+  width: 120px;
+  height: auto;
+  margin: 20px 0;
+  object-fit: contain;
+  background: transparent; 
+}
+
+.container .temp {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.container .location {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.details {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  color: #fff;
+  gap: 40px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 12px; 
+}
+
+.detail-item i {
+  font-size: 32px; 
+  color: #ffffff;
+}
+
+.detail-item .value {
+  font-size: 20px;
+  font-weight: bold;
+  display: block;
+  text-align: left;
+}
+
+.detail-item .label {
+  font-size: 14px;
+  opacity: 0.8;
+  display: block;
+  text-align: left;
+}
